@@ -1,11 +1,11 @@
 {
  "kit": {
-  "sha256": "2ac09624711de42f08e46c0f48d3ec37294a4ddfb9e271917645bc93a77d63e8",
+  "sha256": "3ee954c6a53637704f023a207a440f92422ed44961047e691e0c554f71a27a0d",
   "bytes": 2760140
  },
  "cur": {
-  "sha256": "d1a12039239b47f5e76c6a17210debbf74eacb3cdf417eb58c0a54b1dbb01e5a",
-  "bytes": 440119
+  "sha256": "8c5dd93ee49d6943c2577db7ea3205c1ac4c03a624d689442eaaa0e3ad36a42e",
+  "bytes": 457373
  },
  "hist": {
   "sha256": "5e695cff42ef7281cc8ed7384ea05a1ab3cca5e8be04a9b02d8952c8acbe5966",
